@@ -1,0 +1,10 @@
+body {
+  background-color: #f8f9fa;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+.skill-badge {
+  margin: 2px;
+}
